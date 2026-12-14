@@ -1,0 +1,7 @@
+# Copy to .dev.vars (which is git-ignored) and fill in the real values.
+# Never commit real credentials.
+QF_CLIENT_ID=your-quran-foundation-client-id
+QF_CLIENT_SECRET=your-quran-foundation-client-secret
+# Optional: extra browser origins allowed by CORS (for example the production web domain).
+# http://localhost:8081 and http://127.0.0.1:8081 are always allowed.
+# ALLOWED_ORIGINS=https://app.example.com

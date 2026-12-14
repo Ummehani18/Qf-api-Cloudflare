@@ -10,7 +10,17 @@
 	"observability": {
 		"enabled": true
 	},
-	"upload_source_maps": true
+	"upload_source_maps": true,
+	/**
+	 * Extra browser origins allowed by CORS, comma-separated: put the production web domain here,
+	 * e.g. the Expo Hosting origin below. http://localhost:8081 and http://127.0.0.1:8081 are
+	 * also built in for local web development; they are listed again here for clarity. "*" is ignored.
+	 * Native apps send no Origin and are unaffected.
+	 * QF_CLIENT_ID and QF_CLIENT_SECRET are secrets and must NOT be listed here.
+	 */
+	"vars": {
+		"ALLOWED_ORIGINS": "http://localhost:8081,http://127.0.0.1:8081,https://little-deen--3i1utyrwsr.expo.app,https://little-deen.expo.app"
+	}
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
